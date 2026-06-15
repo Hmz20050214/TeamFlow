@@ -1,0 +1,38 @@
+# ============================================================
+# TeamFlow .gitignore
+# ============================================================
+
+# --- 环境变量（含密钥）---
+.env
+
+# --- 字节编译 ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Python 虚拟环境 ---
+.venv/
+venv/
+env/
+
+# --- Node ---
+node_modules/
+dist/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- 日志 ---
+logs/
+*.log
+
+# --- 操作系统 ---
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+# 忽略 Docker Compose 覆盖文件（本地开发用）
+docker-compose.override.yml

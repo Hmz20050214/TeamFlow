@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(python -m py_compile app/services/ai/base_agent.py)",
+      "Bash(python -m py_compile app/services/ai/general_agent.py)",
+      "Bash(python -m py_compile app/services/ai/dev_project_agent.py)",
+      "Bash(python -m py_compile app/services/ai/course_homework_agent.py)",
+      "Bash(python -m py_compile app/services/ai_service.py)",
+      "Bash(python -c ' *)",
+      "Bash(npx vue-tsc *)",
+      "Bash(tasklist)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill *)",
+      "Bash(python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload)",
+      "Bash(curl *)",
+      "Bash(python -m json.tool)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('code:', d['code'], '| msg:', d['message']\\)\")",
+      "Bash(python -m alembic upgrade head)",
+      "Bash(sqlite3 TeamFlow.db \"ALTER TABLE user ADD COLUMN skill_tags TEXT DEFAULT '[]';\")",
+      "Bash(python -c \"import sqlite3; conn=sqlite3.connect\\('TeamFlow.db'\\); print\\(conn.execute\\('PRAGMA table_info\\(user\\)'\\).fetchall\\(\\)\\); conn.close\\(\\)\")",
+      "Bash(taskkill //F //IM python.exe)",
+      "Bash(nohup python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload)",
+      "Bash(python -c \"from app.main import app; print\\('Import OK'\\)\")",
+      "Bash(ls \"E:\\\\\\\\Jnu\\\\\\\\机器学习\\\\\\\\TeamFlow\\\\\\\\backend\\\\\\\\app\\\\\\\\main.py\")",
+      "Bash(echo \"Started PID: $!\")",
+      "Bash(python -c \"import sqlite3; conn=sqlite3.connect\\('TeamFlow.db'\\); rows=conn.execute\\('SELECT id, username, email, role FROM user'\\).fetchall\\(\\); [print\\(r\\) for r in rows]; conn.close\\(\\)\")",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); print\\(f'Projects: {len\\(data.get\\(\\\\\"data\\\\\",[]\\)\\)} items'\\)\")",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); print\\(f'Tasks: {len\\(data.get\\(\\\\\"data\\\\\",[]\\)\\)} items'\\)\")",
+      "Bash(python -c \"import sqlite3; conn=sqlite3.connect\\('TeamFlow.db'\\); rows=conn.execute\\('SELECT id, title, project_id FROM task'\\).fetchall\\(\\); [print\\(r\\) for r in rows]; conn.close\\(\\)\")",
+      "Bash(nohup python -m uvicorn main:app --host 0.0.0.0 --port 8000)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'code={d[\\\\\"code\\\\\"]}, title={d[\\\\\"data\\\\\"][\\\\\"title\\\\\"]}, children={len\\(d[\\\\\"data\\\\\"][\\\\\"children\\\\\"]\\)}'\\)\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'code={d[\\\\\"code\\\\\"]}, projects={d[\\\\\"data\\\\\"][\\\\\"total\\\\\"]}'\\)\")"
+    ]
+  }
+}
