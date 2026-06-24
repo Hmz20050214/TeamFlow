@@ -178,6 +178,9 @@ const breadcrumbs = computed(() => {
     const pid = route.params.projectId;
     if (route.path.includes("/board")) crumbs.push({ title: "看板" });
     if (route.path.includes("/list")) crumbs.push({ title: "任务列表" });
+    if (route.path.includes("/stats")) crumbs.push({ title: "数据驾驶舱" });
+    if (route.path.includes("/gantt")) crumbs.push({ title: "甘特图" });
+    if (route.path.includes("/calendar")) crumbs.push({ title: "日历视图" });
     if (route.path.includes("/members")) crumbs.push({ title: "成员管理" });
     if (route.path.includes("/files")) crumbs.push({ title: "文件管理" });
   }

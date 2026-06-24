@@ -22,6 +22,8 @@
       <el-col :span="6"><div class="stat-card"><div class="stat-value">{{ overview.status_distribution?.in_progress || 0 }}</div><div class="stat-label">进行中</div></div></el-col>
     </el-row>
 
+    <ProjectIntelligencePanel :project-id="projectId" />
+
     <!-- 图表区 -->
     <el-row :gutter="20">
       <!-- 任务状态饼图 -->
@@ -70,6 +72,7 @@ import { MagicStick } from "@element-plus/icons-vue";
 import { getProjectOverviewApi, getTaskTrendApi, getMemberWorkloadApi, getBurndownApi } from "@/api/stats";
 import { getProjectDetailApi } from "@/api/project";
 import AiWeeklyReport from "@/components/AiWeeklyReport.vue";
+import ProjectIntelligencePanel from "@/components/ProjectIntelligencePanel.vue";
 
 const route = useRoute();
 const projectId = Number(route.params.projectId);

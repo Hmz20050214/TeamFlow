@@ -25,6 +25,9 @@
           </el-button>
           <template #dropdown>
             <el-dropdown-menu>
+              <el-dropdown-item @click="$router.push(`/project/${projectId}/stats`)">数据驾驶舱</el-dropdown-item>
+              <el-dropdown-item @click="$router.push(`/project/${projectId}/gantt`)">甘特图</el-dropdown-item>
+              <el-dropdown-item @click="$router.push(`/project/${projectId}/calendar`)">日历视图</el-dropdown-item>
               <el-dropdown-item @click="$router.push(`/project/${projectId}/members`)">成员管理</el-dropdown-item>
               <el-dropdown-item @click="$router.push(`/project/${projectId}/files`)">文件管理</el-dropdown-item>
             </el-dropdown-menu>
